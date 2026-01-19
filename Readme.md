@@ -4,12 +4,14 @@ Selamat datang di repository **Data Analyst**! Repository ini berisi berbagai su
 
 ## Daftar Isi
 
-- [Pengantar](#pengantar)
-- [Struktur Folder](#struktur-folder)
-- [Persiapan Awal](#persiapan-awal)
-- [Prasyarat](#prasyarat)
-- [Cara Menggunakan](#cara-menggunakan)
-- [Kontribusi](#kontribusi)
+- [Repository Data Analyst](#repository-data-analyst)
+  - [Daftar Isi](#daftar-isi)
+  - [Pengantar](#pengantar)
+  - [Learning Path](#learning-path)
+  - [Struktur Folder](#struktur-folder)
+  - [Persiapan Awal](#persiapan-awal)
+  - [Prasyarat](#prasyarat)
+  - [Cara Menggunakan](#cara-menggunakan)
 
 ## Pengantar
 
@@ -19,6 +21,32 @@ Repository ini ditujukan untuk pemula maupun profesional di bidang analisis data
 - Analisis data eksploratif (EDA)
 - Visualisasi data
 - Analisis statistik
+
+## Learning Path
+
+1. **Python Dasar**  
+   Pengenalan sintaks dan konsep dasar Python untuk analisis data
+
+2. **NumPy**  
+   Operasi numerik, array, dan komputasi data
+
+3. **Pandas**  
+   Manipulasi dan analisis data tabular menggunakan DataFrame
+
+4. **Pandas: Data Cleaning**  
+   Membersihkan data: missing values, duplikasi, formatting, dan tipe data
+
+5. **Data Visualization**  
+   Konsep dasar visualisasi data dan data storytelling
+
+6. **Matplotlib**  
+   Visualisasi data dasar dan kustomisasi plot
+
+7. **Pandas Visualization**  
+   Visualisasi cepat langsung dari DataFrame Pandas
+
+8. **Seaborn**  
+   Visualisasi statistik yang informatif dan estetik
 
 ## Struktur Folder
 
@@ -51,7 +79,7 @@ Repository ini ditujukan untuk pemula maupun profesional di bidang analisis data
 
 ## Prasyarat
 
-Pastikan Anda telah menginstal hal-hal berikut di sistem Anda:
+
 
 - Python 3.8 atau versi lebih baru
 - pip (manajer paket Python)
@@ -65,23 +93,5 @@ Pastikan Anda telah menginstal hal-hal berikut di sistem Anda:
 - Buka file-file notebook untuk mempelajari langkah-langkah analisis data secara rinci.
 - Gunakan script Python dalam file `.py` untuk otomatisasi atau kebutuhan khusus lainnya.
 
-## Kontribusi
-
-Kami terbuka untuk kontribusi! Untuk berkontribusi:
-
-1. Fork repository ini.
-2. Buat branch baru:
-   ```bash
-   git checkout -b fitur/nama-fitur-anda
-   ```
-3. Lakukan perubahan dan commit:
-   ```bash
-   git commit -m "Menambahkan fitur baru"
-   ```
-4. Push ke branch Anda:
-   ```bash
-   git push origin fitur/nama-fitur-anda
-   ```
-5. Buat pull request.
 
 
